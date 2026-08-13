@@ -3,4 +3,4 @@ Welcome to the enterprise-react-cicd-pipeline wiki!
 ## CI/CD
 
 - [Pipeline Reports](Pipeline-Reports)
-- Latest pipeline report: [[Pipeline-Report-2026-08-13-run-31673703860]] (✅ success)
+- Latest pipeline report: [[Pipeline-Report-2026-08-13-run-31683065864]] (❌ failure)
