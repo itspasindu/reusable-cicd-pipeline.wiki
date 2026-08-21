@@ -4,6 +4,7 @@ Final CI/CD reports published after each `main` pipeline run.
 
 | Date (UTC) | Run | Status | Report |
 | --- | --- | --- | --- |
+| 2026-08-21 | [#32452280833](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/32452280833) | ❌ failure | [[Pipeline-Report-2026-08-21-run-32452280833]] |
 | 2026-08-13 | [#31683992068](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/31683992068) | ✅ success | [[Pipeline-Report-2026-08-13-run-31683992068]] |
 | 2026-08-13 | [#31683065864](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/31683065864) | ❌ failure | [[Pipeline-Report-2026-08-13-run-31683065864]] |
 | 2026-08-13 | [#31673703860](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/31673703860) | ✅ success | [[Pipeline-Report-2026-08-13-run-31673703860]] |
