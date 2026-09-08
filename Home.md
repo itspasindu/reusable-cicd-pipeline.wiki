@@ -3,7 +3,7 @@
 ## Reports
 
 - **[Pipeline Reports](Pipeline-Reports)** — all `main` runs
-- **Latest:** [[Pipeline-Report-2026-09-07-run-34085500124]] (✅ success)
+- **Latest:** [[Pipeline-Report-2026-09-08-run-34185612741]] (❌ failure)
 
 ## Reference
 
@@ -20,4 +20,4 @@
 - [CI-CD-PIPELINE.md](https://github.com/itspasindu/enterprise-react-cicd-pipeline/blob/main/docs/CI-CD-PIPELINE.md)
 
 ---
-_Updated 2026-09-07 05:12:16 UTC · Run [#34085500124](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/34085500124)_
+_Updated 2026-09-08 04:10:56 UTC · Run [#34185612741](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/34185612741)_
