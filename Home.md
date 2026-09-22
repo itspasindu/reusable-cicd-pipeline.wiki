@@ -3,13 +3,14 @@
 ## Reports
 
 - **[Pipeline Reports](Pipeline-Reports)** — all `main` runs
-- **Latest:** [[Pipeline-Report-2026-09-08-run-34187569846]] (✅ success)
+- **Latest:** [[Pipeline-Report-2026-09-22-run-35688817098]] (❌ failure)
 
 ## Reference
 
 | Page | Description |
 | --- | --- |
 | [Pipeline Overview](Pipeline-Overview) | Stages and triggers |
+| [Full-Stack Architecture](Full-Stack-Architecture) | Web, API, PostgreSQL, CI and CD |
 | [Artifact Reference](Artifact-Reference) | Downloadable artifacts |
 | [Troubleshooting](Troubleshooting) | Common fixes |
 
@@ -20,4 +21,4 @@
 - [CI-CD-PIPELINE.md](https://github.com/itspasindu/enterprise-react-cicd-pipeline/blob/main/docs/CI-CD-PIPELINE.md)
 
 ---
-_Updated 2026-09-08 04:46:12 UTC · Run [#34187569846](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/34187569846)_
+_Updated 2026-09-22 04:58:06 UTC · Run [#35688817098](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/35688817098)_
