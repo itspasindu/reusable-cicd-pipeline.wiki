@@ -5,6 +5,7 @@ Detailed reports after each `main` pipeline run (newest first).
 | Date (UTC) | Run | Status | Commit | Report |
 | --- | --- | --- | --- | --- |
 | 2026-10-02 | [#36967331896](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/36967331896) | 🔴 | `a7e81d9` | [[Pipeline-Report-2026-10-02-run-36967331896]] |
+| 2026-10-02 | [#36967331896](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/36967331896) | 🔴 | `a7e81d9` | [[Pipeline-Report-2026-10-02-run-36967331896]] |
 | 2026-10-02 | [#36963103119](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/36963103119) | 🔴 | `b6ad2d4` | [[Pipeline-Report-2026-10-02-run-36963103119]] |
 | 2026-10-02 | [#36963103119](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/36963103119) | 🔴 | `b6ad2d4` | [[Pipeline-Report-2026-10-02-run-36963103119]] |
 | 2026-10-01 | [#36850669468](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/36850669468) | 🔴 | `b6ad2d4` | [[Pipeline-Report-2026-10-01-run-36850669468]] |
@@ -53,4 +54,3 @@ Detailed reports after each `main` pipeline run (newest first).
 | 2026-08-13 | [#31673703860](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/31673703860) | ✅ success | [[Pipeline-Report-2026-08-13-run-31673703860]] |
 | 2026-08-13 | [#31672119832](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/31672119832) | ❌ failure | [[Pipeline-Report-2026-08-13-run-31672119832]] |
 | 2026-08-13 | [#31671842180](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/31671842180) | ❌ failure | [[Pipeline-Report-2026-08-13-run-31671842180]] |
-| 2026-08-13 | [#31668984097](https://github.com/itspasindu/enterprise-react-cicd-pipeline/actions/runs/31668984097) | ✅ success | [[Pipeline-Report-2026-08-13-run-31668984097]] |
